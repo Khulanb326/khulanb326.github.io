@@ -1,4 +1,5 @@
 <link rel="stylesheet" href="assets/styles/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
 <div class="layout" markdown="1">
 
@@ -13,10 +14,13 @@ Journalism · Marketing
 
 ## Contact
 
-📍 Milan, Italy<br>
-✉️ <khulanb20326@gmail.com><br>
-💼 [LinkedIn](https://www.linkedin.com/in/khulan-battulga-57584a187)<br>
-💻 [GitHub](https://github.com/khulanb326)
+📍 Milan, Italy
+
+<div class="social">
+  <a href="https://www.linkedin.com/in/khulan-battulga-57584a187" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+  <a href="https://github.com/khulanb326" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+  <a href="mailto:khulanb20326@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+</div>
 
 ## Languages
 
@@ -43,24 +47,12 @@ I have a Bachelor's degree in Journalism and experience in media, marketing, and
 
 ## Education
 
-- **University of Milan**: Master's in Public and Corporate Communication (2026–present)
-- **National University of Mongolia**: Bachelor's in Journalism (2021-2025)
+- **University of Milan**: Master's in Public and Corporate Communication *(2026–2028)*
+- **National University of Mongolia**: Bachelor's in Journalism
 
 ## Experience
 
 - **EDU TV**: Journalism, research, and scriptwriting
 - **IEG**: Marketing, promotion, and education consulting
 - **Cheers Bubble & Fruit**: Barista and customer service
-- **Work & Travel USA**: Waitress and international work experience
-
-## Skills
-
-- Communication and teamwork
-- Journalism and research
-- Marketing and promotion
-- Customer service
-- Adaptability
-
-</div>
-
-</div>
+-

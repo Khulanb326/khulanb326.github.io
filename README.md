@@ -43,8 +43,8 @@ I have a Bachelor's degree in Journalism and experience in media, marketing, and
 
 ## Education
 
-- **University of Milan**: Master's in Public and Corporate Communication *(2026–2028)*
-- **National University of Mongolia**: Bachelor's in Journalism
+- **University of Milan**: Master's in Public and Corporate Communication *(2026–present)*
+- **National University of Mongolia**: Bachelor's in Journalism *(2021-2025)
 
 ## Experience
 

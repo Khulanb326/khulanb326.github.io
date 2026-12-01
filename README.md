@@ -28,11 +28,6 @@ Mongolian: Native<br>
 English: Intermediate<br>
 Italian: Beginner
 
-## Interests
-
-🎥 Media · 🎨 Drawing<br>
-✈️ Travelling · 🌍 Cultures
-
 <p class="quote">"Connecting cultures, sharing stories, and exploring the world through communication."</p>
 
 </div>
@@ -48,11 +43,24 @@ I have a Bachelor's degree in Journalism and experience in media, marketing, and
 ## Education
 
 - **University of Milan**: Master's in Public and Corporate Communication *(2026–2028)*
-- **National University of Mongolia**: Bachelor's in Journalism
+- **National University of Mongolia**: Bachelor's in Journalism (2021-2025)
 
 ## Experience
 
 - **EDU TV**: Journalism, research, and scriptwriting
 - **IEG**: Marketing, promotion, and education consulting
 - **Cheers Bubble & Fruit**: Barista and customer service
--
+- **Work & Travel USA**: Waitress and international work experience
+
+## Interests
+
+<div class="tags">
+  <span>🎥 Media</span>
+  <span>🎨 Drawing</span>
+  <span>✈️ Travelling</span>
+  <span>🌍 Different cultures</span>
+</div>
+
+</div>
+
+</div>
